@@ -1,0 +1,14 @@
+.venv/
+profile/
+__pycache__/
+chrome-profile/
+train.log
+train.remote.log
+*.pyc
+*.part
+game/
+trace.json
+human/
+human.json
+human_styles.json
+human_bot/

@@ -1,0 +1,20 @@
+[project]
+name = "skrapai"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "playwright",
+    "numpy",
+    "torch",
+    "stable-baselines3",
+    "gymnasium",
+    "paramiko>=5.1.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
